@@ -1,4 +1,4 @@
-# battery
+# beacon
 
 ## Install systemd Service
 
