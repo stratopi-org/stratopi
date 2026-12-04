@@ -147,7 +147,7 @@ def create_app():
             rows = read_battery(database_url, start, end)
         except psycopg.Error:
             app.logger.error('Unable to read battery chart data.')
-            return jsonify(error='Unable to load battery data. Check the database connection and permissions.'), 503
+            return jsonify(error='Unable to read the database. Check the connection, permissions, and database availability.'), 503
         figure = build_battery_figure(rows, start, end)
         return app.response_class(figure.to_json(), mimetype='application/json')
 
@@ -175,7 +175,7 @@ def create_app():
             rows = read_location(database_url, start, end)
         except psycopg.Error:
             app.logger.error('Unable to read location chart data.')
-            return jsonify(error='Unable to load location data. Check the database connection and permissions.'), 503
+            return jsonify(error='Unable to read the database. Check the connection, permissions, and database availability.'), 503
         figure = build_location_figure(rows, start, end)
         return app.response_class(figure.to_json(), mimetype='application/json')
 
@@ -192,7 +192,7 @@ def create_app():
             return jsonify(read_location_points(database_url, start, end))
         except psycopg.Error:
             app.logger.error('Unable to read location map data.')
-            return jsonify(error='Unable to load location map data. Check the database connection and permissions.'), 503
+            return jsonify(error='Unable to read the database. Check the connection, permissions, and database availability.'), 503
 
     @app.get('/api/charts/environmental/<chart>')
     def environmental_chart(chart):
@@ -210,7 +210,7 @@ def create_app():
             rows = read_environmental(database_url, start, end, specification['columns'])
         except psycopg.Error:
             app.logger.error('Unable to read environmental chart data.')
-            return jsonify(error='Unable to load environmental data. Check the database connection and permissions.'), 503
+            return jsonify(error='Unable to read the database. Check the connection, permissions, and database availability.'), 503
         figure = build_environmental_figure(rows, start, end, specification)
         return app.response_class(figure.to_json(), mimetype='application/json')
 
@@ -251,7 +251,7 @@ def create_app():
                 bounds = read_time_bounds(database_url)
             except psycopg.Error:
                 app.logger.error('Unable to read the available PostgreSQL time range.')
-                error = 'Unable to load the time range. Check the database connection and permissions.'
+                error = 'Unable to read the database. Check the connection, permissions, and database availability.'
         return render_template('charts.html', time_bounds=bounds, error=error)
 
     @app.get('/data')

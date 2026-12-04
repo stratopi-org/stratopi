@@ -1,0 +1,2 @@
+pip-outdated==0.8.0
+sparkfun-qwiic-buzzer==0.1.6
