@@ -26,7 +26,7 @@ fi
 )
 
 
-read -r -p "Delete all systemd journal entries for all stratopi apps? Continue? [y/N] " response
+read -r -p "Delete systemd journal entries for all stratopi apps? Continue? [y/N] " response
 
 if [[ ! "$response" =~ ^[Yy]$ ]]; then
     exit 0

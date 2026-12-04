@@ -24,7 +24,7 @@ def startup():
         buzzer.configure(
             frequency=frequency,
             duration=duration,
-            volume=5
+            volume=4
         )
 
         buzzer.on()
@@ -39,7 +39,7 @@ try:
     buzzer.configure(
         frequency=2730,
         duration=100,
-        volume=5
+        volume=4
     )
 
     # Play double-blip beacon every 10 seconds
