@@ -21,6 +21,11 @@ esac
 )
 
 (
+    cd "$SOFTWARE_DIR/beacon"
+    sudo service stratopi-beacon "$ARG"
+)
+
+(
     cd "$SOFTWARE_DIR/communication"
     sudo service stratopi-communication "$ARG"
 )
