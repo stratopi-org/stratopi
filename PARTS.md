@@ -42,8 +42,9 @@ I used the [ELEGOO 40pin cable pack](https://www.amazon.com/gp/product/B01EV70C7
 *(TBD)* [Parachute](https://github.com/stratopi-org/stratopi/blob/master/PARTS.md)<br />
 *(TBD)* [Parachute cord / braided polyester/Dacron kite line](https://github.com/stratopi-org/stratopi/blob/master/PARTS.md)
 
-- ### Payload / external shroud
+- ### Payload / external shroud / miscellaneous
 
+[SparkFun Qwiic Buzzer](https://www.sparkfun.com/sparkfun-qwiic-buzzer.html) and [Qwiic cable](https://www.sparkfun.com/flexible-qwiic-cable-200mm.html)<br />
 [Owens Corning FOAMULAR NGX F-150 1 in. x 4 ft. x 8 ft. SSE R-5 XPS Rigid Foam Board Insulation](https://www.homedepot.com/pep/Owens-Corning-FOAMULAR-NGX-F-150-1-in-x-4-ft-x-8-ft-SSE-R-5-XPS-Rigid-Foam-Board-Insulation-20WENGX/315197840)<br />
 [3/8 in. X 3/16 in. X 10 ft. Black High-Density Rubber Foam Weatherstrip Tape](https://www.homedepot.com/pep/Frost-King-3-8-in-X-3-16-in-X-10-ft-Black-High-Density-Rubber-Foam-Weatherstrip-Tape-R338H/100197882)<br />
 [PL 300 Foamboard 10 oz. Latex Construction Adhesive](https://www.homedepot.com/pep/Loctite-PL-300-Foamboard-10-oz-Latex-Construction-Adhesive-Blue-Cartridge-1421941/202020476)<br />

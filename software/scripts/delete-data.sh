@@ -32,5 +32,4 @@ if [[ ! "$response" =~ ^[Yy]$ ]]; then
     exit 0
 fi
 
-sudo journalctl --namespace=stratopi --rotate
-sudo journalctl --namespace=stratopi --vacuum-time=1s
+sudo journalctl --namespace=stratopi --rotate --vacuum-time=1s
