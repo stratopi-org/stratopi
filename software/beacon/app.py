@@ -23,7 +23,6 @@ parser.parse_args()
 
 log.info(f'{NAME} v{VERSION} ({common.python_version()})')
 log.info(f'beaconing every {SLEEP_TIME} seconds')
-buzzer = None
 
 def init_qwiic_buzzer():
     buzzer = qwiic_buzzer.QwiicBuzzer(address=0x34)
@@ -33,7 +32,7 @@ def init_qwiic_buzzer():
 
     return buzzer
 
-def startup_jingle():
+def startup_jingle(buzzer):
     # Frequency (Hz), duration (ms), pause (ms)
     notes = [
         (1047, 100, 50),
