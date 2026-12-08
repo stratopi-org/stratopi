@@ -43,6 +43,10 @@ All the software is written in Python 3 using standard PyPI packages. The patter
 
 Polls the battery percentage as well as the battery temperature and inserts the data into PostgreSQL.
 
+- ### [beacon](https://github.com/stratopi-org/stratopi/tree/master/software/beacon)
+
+An audible startup jingle and beacon every 10 seconds to assist locating the payload.
+
 - ### [communication](https://github.com/stratopi-org/stratopi/tree/master/software/communication)
 
 Listens for battery, environmental, and location data from PostgreSQL via `pg_notify` and sends it to Slack via cellular networks.

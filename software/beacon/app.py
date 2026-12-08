@@ -35,16 +35,12 @@ def init_qwiic_buzzer():
 def startup_jingle(buzzer):
     # Frequency (Hz), duration (ms), pause (ms)
     notes = [
-        (1047, 85, 35),   # C6
-        (1319, 85, 35),   # E6
-        (1568, 150, 90),  # G6
-
-        (1568, 75, 35),   # G6, countdown pulse
-        (1568, 75, 35),   # G6, countdown pulse
-
-        (1760, 115, 35),  # A6
-        (1976, 125, 25),  # B6
-        (2093, 500, 0),   # C7, liftoff
+        (1047, 100, 40),  # C6
+        (1319, 110, 40),  # E6
+        (1568, 150, 40),  # G6
+        (1760, 110, 40),  # A6
+        (1568, 110, 40),  # G6
+        (2093, 600, 0),   # C7
     ]
 
     for frequency, duration, pause in notes:
